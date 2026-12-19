@@ -10,7 +10,7 @@
 |:-----------:|:----------------:|
 | ![donut](img/gêneros.png) | ![growth](img/crescimento.png) |
 
-> 💡 *Run the notebook to see all 6 interactive visualizations with Netflix's dark theme.*
+> 💡 *Run the notebook to see all 6 visualizations with Netflix's dark theme.*
 
 ---
 
@@ -55,8 +55,8 @@ Analyze Netflix's public catalog dataset to answer:
 ```
 netflix-data-analysis/
 │
-├── Netflix_Data_Analysis.ipynb   # Main notebook (outputs included)
-├── netflix_titles.csv            # Dataset (from Kaggle)
+├── Netflix_Data_Analysis.ipynb   # Main analysis notebook
+├── netflix_titles.csv.csv            # Dataset (from Kaggle)
 └── README.md
 ```
 
@@ -66,11 +66,11 @@ netflix-data-analysis/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/netflix-data-analysis.git
+git clone https://github.com/Davibzf/Netflix-data-analysis.git
 cd netflix-data-analysis
 
 # 2. Install dependencies
-pip install pandas matplotlib seaborn jupyter
+pip install -r requirements.txt
 
 # 3. Launch the notebook
 jupyter notebook Netflix_Data_Analysis.ipynb
